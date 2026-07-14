@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Market data
+data/**/*.parquet
+
+# Generated Excel reports
+reports/*.xlsx
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+token.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated reports
+reports/
+
+# Downloaded market data
+data/candles/
+data/daily/
+data/weekly/
+
+# Logs
+*.log
